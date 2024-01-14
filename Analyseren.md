@@ -56,6 +56,8 @@ Gebruikers van eindresultaat
 
 De doelgroep van de Accelerator Portal bestaat uit bedrijven en individuen die geïnteresseerd zijn in het verkrijgen van meer informatie of voorbeelden van de apps en diensten die Backbase aanbiedt. 
 
+***
+
 DOD's 
 
 Deze opdracht is done als:
