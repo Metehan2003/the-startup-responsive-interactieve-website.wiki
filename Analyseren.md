@@ -25,6 +25,8 @@ Het platform omvat verschillende functies, waaronder online bankieren, mobiel ba
 Backbase werkt wereldwijd samen met banken zoals HSBS, RAIFFEISEN, Deutsche Bank en Rabobank. 
 
  
+***
+
 
 Opdrachtomschrijving  
 
