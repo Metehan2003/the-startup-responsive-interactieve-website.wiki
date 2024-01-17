@@ -1,0 +1,5 @@
+> Ik heb voor twee studenten issues geschreven als feedback
+
+1. Damian: https://github.com/DamianR2004/the-startup-responsive-interactieve-website/issues/6
+
+2. Riley: https://github.com/rileyesther/the-startup-responsive-interactieve-website/issues/1
