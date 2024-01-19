@@ -5,4 +5,4 @@
 
 2. Riley: HTML https://github.com/rileyesther/the-startup-responsive-interactieve-website/issues/1
 
-3. Ellenoor: CSS https://github.com/EBok1/the-startup-responsive-interactieve-website/issues/3
+3. Ellenoor: design https://github.com/EBok1/the-startup-responsive-interactieve-website/issues/3
