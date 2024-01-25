@@ -9,7 +9,7 @@ https://github.com/Metehan2003/the-startup-responsive-interactieve-website/blob/
 ***
 ## Mobile first
 
-Ik heb de Backbase site nu mobile first gemaakt door max-width te gebruiken met mediaqueries.
+Ik heb de Backbase site nu mobile first gemaakt door max-width te gebruiken met mediaqueries. (De site is blijkbaar nog niet mobile first)
 
 HTML: https://github.com/Metehan2003/the-startup-responsive-interactieve-website/blob/main/index.html
 
