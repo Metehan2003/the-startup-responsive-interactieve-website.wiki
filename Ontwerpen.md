@@ -1,4 +1,4 @@
-> Schets van wiki perfecte wiki:
+> Schets van perfecte wiki:
 
 ![Image (36)](https://github.com/Metehan2003/the-startup-responsive-interactieve-website/assets/144008559/5c9142e4-aa06-43af-ae83-37def07af2dc)
 
